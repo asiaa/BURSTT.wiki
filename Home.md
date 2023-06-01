@@ -1,4 +1,4 @@
-Welcome to the BURSTT wiki!
+Welcome to the Homin/BURSTT wiki!
 
 [[software]]
 
