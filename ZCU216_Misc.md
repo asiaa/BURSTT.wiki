@@ -1,3 +1,4 @@
+* [[manual pps]]
 * Clock programming files (.txt) are saved in /usr/lib/firmware/ in zcu216 machine
 * show clockfiles
 >>frame<<
