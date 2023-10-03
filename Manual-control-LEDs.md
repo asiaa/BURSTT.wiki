@@ -18,3 +18,4 @@ root@localhost:/sys/class/gpio# sudo echo 1 > /sys/class/gpio/gpio511/value
 root@localhost:/sys/class/gpio# sudo echo 0 > /sys/class/gpio/gpio511/value
 
 ***
+6. One LED on ZCU216 will toggle on and off.
