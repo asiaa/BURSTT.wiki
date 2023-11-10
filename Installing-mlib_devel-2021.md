@@ -6,60 +6,60 @@
 
 ***
 
-apt update
+> apt update
 
-apt install software-properties-common
+> apt install software-properties-common
 
-sudo add-apt-repository ppa:rock-core/qt4
+> sudo add-apt-repository ppa:rock-core/qt4
 
-apt update
+> apt update
 
-apt install libqtcore4 libqtgui4
+> apt install libqtcore4 libqtgui4
 
-cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o/Ubuntu
+> cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o/Ubuntu
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
-cd /opt/Xilinx/Model_Composer/2021.1/lib/lnx64.o/Ubuntu
+> cd /opt/Xilinx/Model_Composer/2021.1/lib/lnx64.o/Ubuntu
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
-cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
+> cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
-apt update
+> apt update
 
-apt install software-properties-common
+> apt install software-properties-common
 
-sudo add-apt-repository ppa:rock-core/qt4
+> sudo add-apt-repository ppa:rock-core/qt4
 
-apt update
+> apt update
 
-apt install libqtcore4 libqtgui4
+> apt install libqtcore4 libqtgui4
 
-cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o/Ubuntu
+> cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o/Ubuntu
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
-cd /opt/Xilinx/Model_Composer/2021.1/lib/lnx64.o/Ubuntu
+> cd /opt/Xilinx/Model_Composer/2021.1/lib/lnx64.o/Ubuntu
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
-cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
+> cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
 
-mkdir exclude
+> mkdir exclude
 
-mv libgmp.so* exclude
+> mv libgmp.so* exclude
 
 ***
