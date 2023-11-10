@@ -3,7 +3,9 @@
 
 * Following the link:[Matlab Error for 2021a](https://gitlab.utu.fi/kjwiik/casper-installation)
 
-``
+
+***
+
 apt update
 apt install software-properties-common
 sudo add-apt-repository ppa:rock-core/qt4
@@ -22,3 +24,24 @@ cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
 mkdir exclude
 mv libgmp.so* exclude
 
+
+
+apt update
+apt install software-properties-common
+sudo add-apt-repository ppa:rock-core/qt4
+apt update
+apt install libqtcore4 libqtgui4
+
+cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o/Ubuntu
+mkdir exclude
+mv libgmp.so* exclude
+
+cd /opt/Xilinx/Model_Composer/2021.1/lib/lnx64.o/Ubuntu
+mkdir exclude
+mv libgmp.so* exclude
+
+cd /opt/Xilinx/Vivado/2021.1/lib/lnx64.o
+mkdir exclude
+mv libgmp.so* exclude
+
+***
