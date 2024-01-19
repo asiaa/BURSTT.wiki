@@ -1,1 +1,1 @@
-* [[Clock File Config.]]
+* [[Clock File Config]]
