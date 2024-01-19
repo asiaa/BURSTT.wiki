@@ -4,5 +4,7 @@
 
 ![image](https://github.com/asiaa/BURSTT/assets/1265867/6d152fea-494d-422b-8d9a-7d7954a54763)
 
+* Clock input to LMX 2594 is a reference clock. It has it own VCO to generate the desired frequency up to 15GHz. 
+
 
 
