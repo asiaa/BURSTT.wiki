@@ -7,3 +7,5 @@ Welcome to the Homin/BURSTT wiki!
 [[KATCP/tcpborphserver]]
 
 [[petalinux]]
+
+[[RFSoC4x2]]
