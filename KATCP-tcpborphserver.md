@@ -4,3 +4,4 @@
 [Build RFDC lib](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/70254659/Creating+Linux+application+targeting+the+RFDC+driver+in+SDK+2018.3)
 
 * Tcpborphserver V8.1. [tcpborphserver for RFSOC](https://casper.groups.et.byu.net/souk-updates/)
+* Tcpborphserver V8.1 [[readme]]
