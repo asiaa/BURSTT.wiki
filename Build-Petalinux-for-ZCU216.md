@@ -54,3 +54,25 @@ $ petalinux-config -c rootfs
          Enter xilinx-zcu216 for YOCTO_MACHINE_NAME option  ( ZCU216 DTG board parameter)
     
 ***
+homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-build
+
+[INFO] Sourcing buildtools
+
+[INFO] Building project
+
+[INFO] Silentconfig project
+
+[INFO] Silentconfig rootfs
+
+[INFO] Generating workspace directory
+
+INFO: bitbake petalinux-image-minimal
+
+NOTE: Started PRServer with DBfile: /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/cache/prserv.sqlite3, Address: 127.0.0.1:35843, PID: 2019
+
+Loading cache: 100% |                     
+                                          | ETA:  --:--:--
+Loaded 0 entries from dependency cache.
+Parsing recipes: 
+  ... take couple of minutes ...
+
