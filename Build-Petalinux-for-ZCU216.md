@@ -47,6 +47,7 @@ $ petalinux-config -c rootfs
          rfdc-read-write
          rfdc-selftest
 	 rfclk
+***
 		
  $ petalinux-config
 
