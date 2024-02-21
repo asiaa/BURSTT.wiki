@@ -15,11 +15,18 @@ INFO: New project successfully created in /home/homin/petalinux/tools/common/pet
 homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config --get-hw-description=/home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2022_1_bsp/components/plnx_workspace/device-tree/device-tree/hardware_description.xsa --silentconfig
 ***
 homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> project-spec/meta-user/conf/user-rootfsconfig << EOF
+
 > CONFIG_peekpoke
+
 > CONFIG_gpio-demo
+
 > CONFIG_rfdc
+
 > CONFIG_rfdc-read-write
+
 > CONFIG_rfdc-selftest
+
 > CONFIG_rfclk
+
 > EOF
 ****
