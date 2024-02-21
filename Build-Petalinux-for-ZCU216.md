@@ -30,3 +30,26 @@ homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> 
 
 > EOF
 ****
+homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
+[INFO] Sourcing buildtools
+
+[INFO] Silentconfig project
+
+[INFO] Generating kconfig for rootfs
+
+[INFO] Menuconfig rootfs
+
+[INFO] Generating plnxtool conf file
+
+$ petalinux-config -c rootfs
+         Select following packages and save it
+         rfdc
+         rfdc-read-write
+         rfdc-selftest
+	 rfclk
+		
+ $ petalinux-config
+
+         Enter xilinx-zcu216 for YOCTO_MACHINE_NAME option  ( ZCU216 DTG board parameter)
+    
+***
