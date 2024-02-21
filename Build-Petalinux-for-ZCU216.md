@@ -74,5 +74,5 @@ Loading cache: 100% |
                                           | ETA:  --:--:--
 Loaded 0 entries from dependency cache.
 Parsing recipes: 
-  ... take couple of minutes ...
+  ... take a while ...
 
