@@ -113,11 +113,30 @@ Parsing recipes:
     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  petalinux-package --wic --extra-bootfiles "rootfs.cpio.gz.u-boot" --images-dir pre-built/linux/images --outdir pre-built/linux/images
    ...
 
-The following build artifacts were used to create the image(s):
-  ROOTFS_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/wic/rootfs
-  BOOTIMG_DIR:                  /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
-  KERNEL_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
-  NATIVE_SYSROOT:               /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/tmp/work/cortexa72-cortexa53-xilinx-linux/wic-tools/1.0-r0/recipe-sysroot-native
+    The following build artifacts were used to create the image(s):
+    ROOTFS_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/wic/rootfs
+    BOOTIMG_DIR:                  /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
+    KERNEL_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
+    NATIVE_SYSROOT:               /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/tmp/work/cortexa72-cortexa53-xilinx-linux/wic-tools/1.0-r0/recipe-sysroot-native
 
 
 ****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ echo '/include/ "xen.dtsi"' >> project-spec/meta-user/recipes-bsp/device-tree/files/system-user.dtsi
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ echo 'SRC_URI += "file://xen.dtsi"' >> project-spec/meta-user/recipes-bsp/device-tree/device-tree.bbappend
+
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config
+
+Select following config and save it.
+Image Packaging Configuration
+  Root filesystem type (INITRD)
+  INITRAMFS/INITRD Image name (petalinux-image-minimal)    
+
+***
+   homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
+
+Select following package and save it	
+  packagegroup-petalinux-xen
+
+***
