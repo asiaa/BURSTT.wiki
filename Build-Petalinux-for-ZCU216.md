@@ -5,20 +5,20 @@
 
 4. My exercise is:
 ***
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin$  petalinux-create -t project --template zynqMP --force -n zcu216_v2022_1
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin$  petalinux-create -t project --template zynqMP --force -n zcu216_v2022_1
 
 INFO: Create project: zcu216_v2022_1
 
 INFO: New project successfully created in /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1
 
 ***
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config --get-hw-description=/home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2022_1_bsp/components/plnx_workspace/device-tree/device-tree/hardware_description.xsa --silentconfig
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config --get-hw-description=/home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2022_1_bsp/components/plnx_workspace/device-tree/device-tree/hardware_description.xsa --silentconfig
 ***
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
 
-****
+***
 
-           Enable openamp and its examples in rootfs
+      Enable openamp and its examples in rootfs
 			Select following "Filesystem packages" -> "misc"  and save it
 				openamp-fw-echo-testd
 				openamp-fw-mat-muld
@@ -27,7 +27,7 @@ homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinu
 				packagegroup-petalinux-openamp
 
 ***
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> project-spec/meta-user/conf/user-rootfsconfig << EOF
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> project-spec/meta-user/conf/user-rootfsconfig << EOF
 
 > CONFIG_peekpoke
 
@@ -43,7 +43,7 @@ homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> 
 
 > EOF
 ****
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
 [INFO] Sourcing buildtools
 
 [INFO] Silentconfig project
@@ -54,7 +54,7 @@ homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinu
 
 [INFO] Generating plnxtool conf file
 ***
-$ petalinux-config -c rootfs
+    $ petalinux-config -c rootfs
 ***
           Select following packages and save it
           rfdc
@@ -63,12 +63,12 @@ $ petalinux-config -c rootfs
 	  rfclk
 ***
 		
- $ petalinux-config
+     $ petalinux-config
  ***
          Enter xilinx-zcu216 for YOCTO_MACHINE_NAME option  ( ZCU216 DTG board parameter)
     
 ***
-homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-build
+     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-build
 
 [INFO] Sourcing buildtools
 
