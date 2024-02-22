@@ -172,6 +172,22 @@ Select following package and save it
     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ rsync -arz --progress --delete images/linux/xen_boot_* pre-built/linux/xen
 
 ****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-package --bsp -p .  --output plnx_zcu216_bsp_2024feb22
+
+   INFO: Target BSP "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1 /plnx_zcu216_bsp_2024feb22.bsp" will contain the following projects
+    INFO: PetaLinux project: /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1
+    INFO: Sourcing build environment
+    INFO: 	Copying /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/.petalinux
+    INFO: 	Copying /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/.gitignore
+    INFO: 	Copying /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built
+    INFO: 	Copying /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/project-spec
+    INFO: 	Copying /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/components
+    INFO: Creating BSP
+    INFO: Generating package plnx_zcu216_bsp_2024feb22.bsp...
+    INFO: BSP is ready
+
+***
+
 
 
 
