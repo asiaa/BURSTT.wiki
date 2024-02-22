@@ -148,7 +148,8 @@ Select following package and save it
 4. Petalinux-build doesn't create the subdirectory "xen" under ~/image/linux.
 
 ****
-
+    $cp -L <project root>/images/linux/rootfs.cpio.gz <project root>/pre-built/linux/images/xen-rootfs.cpio.gz
+****
     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/xen/$ cat > xen.cfg << EOL
     MEMORY_START="0x0"
     MEMORY_END="0x80000000"
