@@ -147,9 +147,31 @@ Select following package and save it
 3. Copy all the "xen*.*" files from ~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/images/linux/Image pre-built/linux/xen.
 4. Petalinux-build doesn't create the subdirectory "xen" under ~/image/linux.
 
+****
 
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/xen/$ cat > xen.cfg << EOL
+    MEMORY_START="0x0"
+    MEMORY_END="0x80000000"
+    XEN="xen"
+    DOM0_KERNEL="xen-Image"
+    DEVICE_TREE="xen.dtb"
+    DOM0_RAMDISK="xen-rootfs.cpio.gz"
+    NUM_DOMUS="0"
+    UBOOT_SOURCE="xen_boot.source"
+    UBOOT_SCRIPT="xen_boot.scr"
+    EOL
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ export XEN_CONFIG="~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/xen/xen.cfg"
 
-   
+	homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$		$ export XEN_CONFIG_SKIP="1"
+
+***			
+    $ petalinux-build -c kernel -x do_deploy
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ rsync -arz --progress --delete images/linux/xen_boot_* pre-built/linux/xen
+
+****
+
 
 
 
