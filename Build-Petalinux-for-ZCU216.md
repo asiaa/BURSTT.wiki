@@ -99,3 +99,9 @@ Parsing recipes:
   ... took 20 mins ...
 
 ***
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-package --boot --u-boot --force
+    ...
+    [INFO]   : Bootimage generated successfully
+
+
+****
