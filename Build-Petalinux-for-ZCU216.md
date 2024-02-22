@@ -14,6 +14,19 @@ INFO: New project successfully created in /home/homin/petalinux/tools/common/pet
 ***
 homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config --get-hw-description=/home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2022_1_bsp/components/plnx_workspace/device-tree/device-tree/hardware_description.xsa --silentconfig
 ***
+homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config -c rootfs
+
+****
+
+           Enable openamp and its examples in rootfs
+			Select following "Filesystem packages" -> "misc"  and save it
+				openamp-fw-echo-testd
+				openamp-fw-mat-muld
+				openamp-fw-rpc-demo
+			Select following "Petalinux  package Group"   and save it		
+				packagegroup-petalinux-openamp
+
+***
 homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cat >> project-spec/meta-user/conf/user-rootfsconfig << EOF
 
 > CONFIG_peekpoke
@@ -40,17 +53,18 @@ homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinu
 [INFO] Menuconfig rootfs
 
 [INFO] Generating plnxtool conf file
-
+***
 $ petalinux-config -c rootfs
-         Select following packages and save it
-         rfdc
-         rfdc-read-write
-         rfdc-selftest
-	 rfclk
+***
+          Select following packages and save it
+          rfdc
+          rfdc-read-write
+          rfdc-selftest
+	  rfclk
 ***
 		
  $ petalinux-config
-
+ ***
          Enter xilinx-zcu216 for YOCTO_MACHINE_NAME option  ( ZCU216 DTG board parameter)
     
 ***
