@@ -105,3 +105,19 @@ Parsing recipes:
 
 
 ****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  mkdir -p pre-built/linux/images
+ 
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  cp -r images/linux/* pre-built/linux/images/
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$  petalinux-package --wic --extra-bootfiles "rootfs.cpio.gz.u-boot" --images-dir pre-built/linux/images --outdir pre-built/linux/images
+   ...
+
+The following build artifacts were used to create the image(s):
+  ROOTFS_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/wic/rootfs
+  BOOTIMG_DIR:                  /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
+  KERNEL_DIR:                   /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images
+  NATIVE_SYSROOT:               /home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/build/tmp/work/cortexa72-cortexa53-xilinx-linux/wic-tools/1.0-r0/recipe-sysroot-native
+
+
+****
