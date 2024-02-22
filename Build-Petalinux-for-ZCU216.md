@@ -88,5 +88,14 @@ Loading cache: 100% |
                                           | ETA:  --:--:--
 Loaded 0 entries from dependency cache.
 Parsing recipes: 
-  ... take a while ...
 
+  ... 
+ Summary: There were 22 WARNING messages.
+
+ INFO: Failed to copy built images to tftp dir: /tftpboot
+
+ [INFO] Successfully built project
+
+  ... took 20 mins ...
+
+***
