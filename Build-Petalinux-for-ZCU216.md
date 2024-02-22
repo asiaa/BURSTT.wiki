@@ -140,3 +140,20 @@ Select following package and save it
   packagegroup-petalinux-xen
 
 ***
+   homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ cp -L images/linux/Image pre-built/linux/images/xen-Image
+ ***
+1. There is something wrong if follows the README procedure.
+2. Create a sub-directory "xen" under  pre-built/linux/
+3. Copy all the "xen*.*" files from ~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/images/linux/Image pre-built/linux/xen.
+4. Petalinux-build doesn't create the subdirectory "xen" under ~/image/linux.
+
+
+
+   
+
+
+
+
+
+
+
