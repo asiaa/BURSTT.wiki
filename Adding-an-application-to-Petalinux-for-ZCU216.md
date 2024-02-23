@@ -21,8 +21,14 @@
 ****
     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-config 
 ****
-4. Package the BOOT.BIN file by :+1: 
-    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-package --boot --force --fpga pre-built/linux/images/system.bit    --fsbl pre-built/linux/images/zynqmp_fsbl.elf    --u-boot pre-built/linux/images/u-boot.elf   --pmufw pre-built/linux/images/pmufw.elf   --atf pre-built/linux/images/bl31.elf
+4. Package the BOOT.BIN file by:
+****
+     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-package --boot --force --fpga pre-built/linux/images/system.bit    --fsbl pre-built/linux/images/zynqmp_fsbl.elf    --u-boot pre-built/linux/images/u-boot.elf   --pmufw pre-built/linux/images/pmufw.elf   --atf pre-built/linux/images/bl31.elf
 
 ****
 5. Copy that generated BOOT.BIN under ~/images/linux and "boot.scr", "Image", "system.dtb" and "rootfs.cpio.gz.u-boot" to SD card. Don't include other files.
+
+****
+6. After booting, go to /usr/bin then run the 
+****
+    # helloworld-app
