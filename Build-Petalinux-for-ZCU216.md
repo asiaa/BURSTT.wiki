@@ -201,7 +201,7 @@ Select following package and save it
 
 1. the new BOOT.BIN was saved in ~/images/linux.
 2. Copies that BOOT.BIN file to SD card with "boot.scr","rootfs.cpio.gz.u-boot","system.dtb" and "Image".
-3 Be careful about the partition of SD card, there are 2 of them, copied files to the one with BOOT.BIN.
+3. Be careful about the partition of SD card, there are 2 of them, copied files to the one with BOOT.BIN.
 
 
 
