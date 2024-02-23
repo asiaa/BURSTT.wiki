@@ -187,6 +187,23 @@ Select following package and save it
      INFO: BSP is ready
 
 ***
+#  Pack the Boot files:
+
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-package --boot --force --fpga pre-built/linux/images/system.bit    --fsbl pre-built/linux/images/zynqmp_fsbl.elf    --u-boot pre-built/linux/images/u-boot.elf   --pmufw pre-built/linux/images/pmufw.elf   --atf pre-built/linux/images/bl31.elf
+    [INFO] Sourcing buildtools
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/zynqmp_fsbl.elf"
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/pmufw.elf"
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/system.bit"
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/bl31.elf"
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/images/linux/system.dtb"
+    INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/u-boot.elf"
+    INFO: Generating zynqmp binary package BOOT.BIN...
+
+# the new BOOT.BIN was saved in ~/images/linux.
+# Copies that BOOT.BIN file to SD card with "boot.scr","rootfs.cpio.gz.u-boot","system.dtb" and "Image".
+# Be careful about the partition of SD card, there are 2 of them, copied files to the one with BOOT.BIN.
+
+
 
 
 
