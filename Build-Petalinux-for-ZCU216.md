@@ -199,9 +199,9 @@ Select following package and save it
     INFO: File in BOOT BIN: "/home/homin/petalinux/tools/common/petalinux/bin/zcu216_v2022_1/pre-built/linux/images/u-boot.elf"
     INFO: Generating zynqmp binary package BOOT.BIN...
 
-# the new BOOT.BIN was saved in ~/images/linux.
-# Copies that BOOT.BIN file to SD card with "boot.scr","rootfs.cpio.gz.u-boot","system.dtb" and "Image".
-# Be careful about the partition of SD card, there are 2 of them, copied files to the one with BOOT.BIN.
+1. the new BOOT.BIN was saved in ~/images/linux.
+2. Copies that BOOT.BIN file to SD card with "boot.scr","rootfs.cpio.gz.u-boot","system.dtb" and "Image".
+3 Be careful about the partition of SD card, there are 2 of them, copied files to the one with BOOT.BIN.
 
 
 
