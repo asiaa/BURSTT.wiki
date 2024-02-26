@@ -32,3 +32,11 @@
 6. After booting, go to /usr/bin then run the 
 ****
     # helloworld-app
+
+****
+7. If no board is available, can run the simulation instead. user and password is petalinux 
+
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/zcu216_v2022_1$ petalinux-boot --qemu --prebuilt 3
+
+****
