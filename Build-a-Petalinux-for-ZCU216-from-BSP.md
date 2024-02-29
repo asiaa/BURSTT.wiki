@@ -11,6 +11,13 @@
     INFO: New project successfully created in /home/homin/petalinux/tools/common/petalinux/bin/
 
 ***
+
+3. Choose "filesystem-> base -> enable "i2c-tools"
+
+****
+     homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1$ petalinux-config -c rootfs
+
+****
     
 
 
