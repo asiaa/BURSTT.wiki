@@ -19,6 +19,15 @@
 
 ****
     
+4. 
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1$ petalinux-build --sdk
+    
+    ...  takes about 1 hour
 
+    [INFO] Copying SDK Installer...
+    [INFO] Successfully built project
+
+****
 
 
