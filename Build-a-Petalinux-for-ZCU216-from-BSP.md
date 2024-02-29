@@ -29,5 +29,19 @@
     [INFO] Successfully built project
 
 ****
+5. 
+****
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1$ petalinux-package --sysroot
+PetaLinux SDK installer version 2023.1
+======================================
+    You are about to install the SDK to "/home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1/images/linux/sdk". Proceed [Y/n]? Y
+    Extracting SDK.........................................................................................done
+    Setting it up...done
+    SDK has been successfully set up and is ready to be used.
+    Each time you wish to use the SDK in a new shell session, you need to source the environment setup script e.g.
+    $ . /home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1/images/linux/sdk/environment-setup-cortexa72-cortexa53-xilinx-linux
+
+****
+
 
 
