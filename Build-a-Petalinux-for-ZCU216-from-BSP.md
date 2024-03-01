@@ -42,6 +42,14 @@
     $ . /home/homin/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1/images/linux/sdk/environment-setup-cortexa72-cortexa53-xilinx-linux
 
 ****
+6.
+ Check the rfdc and metal libraries in the sysroot.
 
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1$ cd images/linux/sdk/sysroots/cortexa72-cortexa53-xilinx-linux/
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1/images/linux/sdk/sysroots/cortexa72-cortexa53-xilinx-linux/usr/lib$ ls librf*
+    librfclk.so  librfclk.so.1  librfclk.so.1.0  librfdc.so  librfdc.so.12  librfdc.so.12.0
+    homin@homin-5820:~/petalinux/tools/common/petalinux/bin/xilinx-zcu216-2023.1/images/linux/sdk/sysroots/cortexa72-cortexa53-xilinx-linux/usr/lib$ ls libmet*
+    libmetal.so  libmetal.so.1  libmetal.so.1.3.0
+****
 
 
