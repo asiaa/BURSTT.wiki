@@ -1,0 +1,1 @@
+[Vitis Embedded Linux: Sysroot and Library usage](https://support.xilinx.com/s/article/1175461?language=en_US)
