@@ -1,5 +1,6 @@
 * [[Get the Library]]
-* [ALPACA](https://github.com/asiaa/BURSTT/wiki/Software/_edit)
+* [ALPACA](https://gitlab.ras.byu.edu/alpaca)
+
 [[https://gitlab.ras.byu.edu/alpaca/casper/casperfpga/-/tree/rfsocs/rfdc-mts | Mitch Burnett's MTS developing repository]]
 * [[https://gitlab.ras.byu.edu/alpaca/casper/mlib_devel/-/tree/rfsocs/devel | Mitch Burnett's developing repository]]
 * [[https://gitlab.ras.byu.edu/alpaca/casper/tutorials_devel/-/tree/rfsoc/docs/tutorials/rfsoc | Tutorial prior to CASPER]]
