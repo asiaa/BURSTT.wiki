@@ -1,6 +1,6 @@
 * [[Get the Library]]
 * [KATCP](https://gitlab.ras.byu.edu/alpaca/casper/katcp)
-* [casperfpga](https://gitlab.ras.byu.edu/alpaca/casper/casper
+* [casperfpga](https://gitlab.ras.byu.edu/alpaca/casper/casperfpga)
 
 * Setup virtual python environment. [[https://docs.python.org/3/tutorial/venv.html | venv]]  
 * [[Virtual python local example]]
