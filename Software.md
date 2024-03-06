@@ -1,5 +1,5 @@
 * [[Get the Library]]
-* [ALPACA](https://gitlab.ras.byu.edu/alpaca)
+* [KATCP](https://gitlab.ras.byu.edu/alpaca/casper/katcp)
 
 [[https://gitlab.ras.byu.edu/alpaca/casper/casperfpga/-/tree/rfsocs/rfdc-mts | Mitch Burnett's MTS developing repository]]
 * [[https://gitlab.ras.byu.edu/alpaca/casper/mlib_devel/-/tree/rfsocs/devel | Mitch Burnett's developing repository]]
