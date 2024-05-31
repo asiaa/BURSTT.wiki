@@ -8,4 +8,6 @@ Welcome to the Homin/BURSTT wiki!
 
 [[petalinux]]
 
+[[Timing]]
+
 [[RFSoC4x2]]
