@@ -1,4 +1,5 @@
 # External 10MHz
+* 2025-11-10. The clock file setting: PLL1: N == 1. That makes the locking frequency equals to 10MHz, if external input is 10MHz.
 
 * If external 10MHz presented correctly, LED,DS1, on the CLK104 will light.
 * [LMK04828 data sheet](https://www.ti.com/lit/gpn/lmk04828)
