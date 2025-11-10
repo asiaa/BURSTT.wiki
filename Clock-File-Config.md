@@ -1,4 +1,5 @@
-# For LMK04828, make N=1 at PLL1. i.e. 10MHz external input, the PLL locking freq. has to be 10MHz. That will make the phase consistent no matters power cycling. Reference clock file = 20251107.
+# Clock Sync.
+For LMK04828, make N=1 at PLL1. i.e. 10MHz external input, the PLL locking freq. has to be 10MHz. That will make the phase consistent no matters power cycling. Reference clock file = 20251107.
 
 # * LMX 2594 
 # * Multi-chip sync [TI LMK](https://www.ti.com/lit/an/snaa294/snaa294.pdf?ts=1720737764619&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMK04828)
