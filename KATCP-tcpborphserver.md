@@ -6,3 +6,5 @@
 
 * Tcpborphserver V8.1. [tcpborphserver for RFSOC](https://casper.groups.et.byu.net/souk-updates/)
 * Tcpborphserver V8.1 [[readme]]
+
+* [[Command line-katcp]] 
