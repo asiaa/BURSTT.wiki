@@ -1,48 +1,48 @@
 homin@homin-5820:~$ telnet 192.168.40.221  7147
-Trying 192.168.40.221...
-Connected to 192.168.40.221.
-Escape character is '^]'.
-#version-connect katcp-library v0.2.0-295-g5b314db-dirty 2024-01-11T03:34:31
-#version-connect katcp-protocol 5.0-M
-#version-connect kernel 5.4.0-xilinx-v2020.2 #1\_SMP\_Thu\_Jul\_15\_16:49:16\_UTC\_2021
-?help
-#help client-list displays\_client\_list\_(?client-list)
-#help listener-create accept\_new\_duplex\_connections\_on\_given\_interface\_(?listener-create\_label\_[port\_[interface\_[group]]])
-#help system-info report\_server\_information\_(?system-info)
-#help version version\_operations\_(?sensor\_[add\_module\_version\_[mode]|remove\_module])
-#help sensor sensor\_operations\_(?sensor\_[list|create|relay\_job-name])
-#help process register\_a\_process\_command\_(?process\_executable\_help-string\_[mode]
-#help job job\_operations\_(?job\_[list|process\_notice-name\_exec://executable-file|network\_notice-name\_katcp://net-host:remote-port|watchdog\_job-name|match\_job-name\_inform-message|stop\_job-name])
-#help arb arbitrary\_callback\_manipulation\_(?arb\_[list]
-#help define runtime\_definitions\_(?define\_[mode\_name]
-#help notice notice\_operations\_(?notice\_[list|watch|wake])
-#help dispatch dispatch\_operations\_(?dispatch\_[list])
-#help rfdc-set-imr-mode set\_IMR\_filter\_mode\_(?rfdc-set-imr-mode\_dac-tile-idx\_dac-blk-idx\_0(lowpass)|1(highpass))
-#help rfdc-get-imr-mode get\_IMR\_filter\_mode\_(?rfdc-get-imr-mode\_dac-tile-idx\_dac-blk-idx)
-#help rfdc-set-invsincfir set\_inverse\_sinc\_fir\_mode\_(?rfdc-set-invsincfir\_dac-tile-idx\_dac-blk-idx)
-#help rfdc-get-invsincfir get\_inverse\_sinc\_fir\_mode\_(?rfdc-get-invsincfir\_dac-tile-idx\_dac-blk-idx)
-#help rfdc-invsincfir-enabled check\_if\_inverse\_sinc\_fir\_is\_enabled\_(?rfdc-invsincfir-enabled\_dac-tile-idx\_dac-blk-idx)
-#help rfdc-set-vop set\_output\_current\_in\_micro\_amp\_(?rfdc-set-vop\_dac-tile-idx\_dac-blk-idx\_output-current-uA)
-#help rfdc-get-output-current get\_output\_current\_in\_micro\_amp\_(?rfdc-get-output-current\_dac-tile-idx\_dac-blk-idx)
-#help rfdc-set-adc-thresh set\_ADC\_threshold\_settings\_(?rfdc-get-adc-thresh\_tile-num\_block-num\_thresh-settings)
-#help rfdc-get-adc-thresh get\_ADC\_threshold\_settings\_(?rfdc-get-adc-thresh\_tile-num\_block-num)
-#help rfdc-set-cal-mode set\_ADC\_calibration\_mode\_(?rfdc-set-cal-mode\_tile-num\_block-num\_1(mode\_1)|2(mode\_2))
-#help rfdc-get-cal-mode get\_ADC\_calibration\_mode\_(?rfdc-get-cal-mode\_tile-num\_block-num)
-#help rfdc-disable-user-coeffs disable\_ADC\_cal\_coeffs\_set\_by\_user\_(?rfdc-disable-user-coeffs\_tile-num\_block-num\_cal-blk-id)
-#help rfdc-set-cal-coeffs set\_calibration\_coeffs\_for\_cal\_block\_(?rfdc-get-cal-freeze\_tile-num\_block-num\_cal-blk-id\_coeff0-7)
-#help rfdc-get-cal-coeffs get\_calibration\_coeffs\_for\_cal\_block\_(?rfdc-get-cal-freeze\_tile-num\_block-num\_cal-blk-id)
-#help rfdc-set-cal-freeze set\_background\_calibration\_freeze\_settings\_(?rfdc-set-cal-freeze\_tile-num\_block-num\_0(unfreeze)|1(freeze))
-#help rfdc-get-cal-freeze get\_background\_calibration\_freeze\_settings\_(?rfdc-get-cal-freeze\_tile-num\_block-num)
-#help rfdc-set-dsa set\_digital\_step\_attenuator\_values\_(?rfdc-set-dsa\_tile-num\_block-num\_atten-db)
-#help rfdc-get-dsa get\_digital\_step\_attenuator\_values\_(?rfdc-get-dsa\_adc-tile-idx\_adc-blk-idx)
-#help rfdc-mts-report provide\_detailed\_mts\_marker\_report\_(?rfdc-mts-report)
-#help rfdc-report-mts-latency report\_latency\_from\_mts\_(?rfdc-report-mts-latency)
-#help rfdc-run-mts run\_multi-tile\_synchronization\_(?rfdc-run-mts\_tile-mask)
-#help rfdc-get-clk-src get\_adc|dac\_converter\_clock\_source\_(?rfdc-get-clk-src\_tile-num\_adc|dac)
-#help rfdc-pll-lock-status show\_adc|dac\_converter\_pll\_lock\_status\_(?rfdc-pll-lock-status\_tile-num\_adc|dac)
-#help rfdc-set-pll-config dynamically\_config\_pll\_for\_adc|dac\_converter\_(?rfdc-set-pll-config\_tile-num\_adc|dac\_clk-src\_pll-ref-freq\_sample-rate)
+ Trying 192.168.40.221...
+ Connected to 192.168.40.221.
+ Escape character is '^]'.
+ #version-connect katcp-library v0.2.0-295-g5b314db-dirty 2024-01-11T03:34:31
+ #version-connect katcp-protocol 5.0-M
+ #version-connect kernel 5.4.0-xilinx-v2020.2 #1\_SMP\_Thu\_Jul\_15\_16:49:16\_UTC\_2021
+ ?help
+ #help client-list displays\_client\_list\_(?client-list)
+ #help listener-create accept\_new\_duplex\_connections\_on\_given\_interface\_(?listener-  create\_label\_[port\_[interface\_[group]]])
+ #help system-info report\_server\_information\_(?system-info)
+ #help version version\_operations\_(?sensor\_[add\_module\_version\_[mode]|remove\_module])
+ #help sensor sensor\_operations\_(?sensor\_[list|create|relay\_job-name])
+ #help process register\_a\_process\_command\_(?process\_executable\_help-string\_[mode]
+ #help job job\_operations\_(?job\_[list|process\_notice-name\_exec://executable-file|network\_notice- name\_katcp://net-host:remote-port|watchdog\_job-name|match\_job-name\_inform-message|stop\_job-name])
+ #help arb arbitrary\_callback\_manipulation\_(?arb\_[list]
+ #help define runtime\_definitions\_(?define\_[mode\_name]
+ #help notice notice\_operations\_(?notice\_[list|watch|wake])
+ #help dispatch dispatch\_operations\_(?dispatch\_[list])
+ #help rfdc-set-imr-mode set\_IMR\_filter\_mode\_(?rfdc-set-imr-mode\_dac-tile-idx\_dac-blk- idx\_0(lowpass)|1(highpass))
+ #help rfdc-get-imr-mode get\_IMR\_filter\_mode\_(?rfdc-get-imr-mode\_dac-tile-idx\_dac-blk-idx)
+ #help rfdc-set-invsincfir set\_inverse\_sinc\_fir\_mode\_(?rfdc-set-invsincfir\_dac-tile-idx\_dac-blk-idx)
+ #help rfdc-get-invsincfir get\_inverse\_sinc\_fir\_mode\_(?rfdc-get-invsincfir\_dac-tile-idx\_dac-blk-idx)
+ #help rfdc-invsincfir-enabled check\_if\_inverse\_sinc\_fir\_is\_enabled\_(?rfdc-invsincfir-enabled\_dac-tile-idx\_dac-blk-idx)
+ #help rfdc-set-vop set\_output\_current\_in\_micro\_amp\_(?rfdc-set-vop\_dac-tile-idx\_dac-blk-idx\_output-current-uA)
+ #help rfdc-get-output-current get\_output\_current\_in\_micro\_amp\_(?rfdc-get-output-current\_dac-tile-idx\_dac-blk-idx)
+ #help rfdc-set-adc-thresh set\_ADC\_threshold\_settings\_(?rfdc-get-adc-thresh\_tile-num\_block-num\_thresh-settings)
+ #help rfdc-get-adc-thresh get\_ADC\_threshold\_settings\_(?rfdc-get-adc-thresh\_tile-num\_block-num)
+ #help rfdc-set-cal-mode set\_ADC\_calibration\_mode\_(?rfdc-set-cal-mode\_tile-num\_block-num\_1(mode\_1)|2(mode\_2))
+ #help rfdc-get-cal-mode get\_ADC\_calibration\_mode\_(?rfdc-get-cal-mode\_tile-num\_block-num)
+ #help rfdc-disable-user-coeffs disable\_ADC\_cal\_coeffs\_set\_by\_user\_(?rfdc-disable-user-coeffs\_tile-num\_block-num\_cal-blk-id)
+ #help rfdc-set-cal-coeffs set\_calibration\_coeffs\_for\_cal\_block\_(?rfdc-get-cal-freeze\_tile-num\_block-num\_cal-blk-id\_coeff0-7)
+ #help rfdc-get-cal-coeffs get\_calibration\_coeffs\_for\_cal\_block\_(?rfdc-get-cal-freeze\_tile-num\_block-num\_cal-blk-id)
+ #help rfdc-set-cal-freeze set\_background\_calibration\_freeze\_settings\_(?rfdc-set-cal-freeze\_tile-num\_block-num\_0(unfreeze)|1(freeze))
+ #help rfdc-get-cal-freeze get\_background\_calibration\_freeze\_settings\_(?rfdc-get-cal-freeze\_tile-num\_block-num)
+ #help rfdc-set-dsa set\_digital\_step\_attenuator\_values\_(?rfdc-set-dsa\_tile-num\_block-num\_atten-db)
+ #help rfdc-get-dsa get\_digital\_step\_attenuator\_values\_(?rfdc-get-dsa\_adc-tile-idx\_adc-blk-idx)
+ #help rfdc-mts-report provide\_detailed\_mts\_marker\_report\_(?rfdc-mts-report)
+ #help rfdc-report-mts-latency report\_latency\_from\_mts\_(?rfdc-report-mts-latency)
+ #help rfdc-run-mts run\_multi-tile\_synchronization\_(?rfdc-run-mts\_tile-mask)
+ #help rfdc-get-clk-src get\_adc|dac\_converter\_clock\_source\_(?rfdc-get-clk-src\_tile-num\_adc|dac)
+ #help rfdc-pll-lock-status show\_adc|dac\_converter\_pll\_lock\_status\_(?rfdc-pll-lock-status\_tile-num\_adc|dac)
+ #help rfdc-set-pll-config dynamically\_config\_pll\_for\_adc|dac\_converter\_(?rfdc-set-pll-config\_tile- num\_adc|dac\_clk-src\_pll-ref-freq\_sample-rate)
 #help rfdc-get-pll-config get\_pll\_config\_for\_adc|dac\_converter\_(?rfdc-get-pll-config\_tile-num\_adc|dac)
-#help rfdc-update-nco set\_fine\_mixer\_freq\_and\_phase\_for\_adc|dac\_converter\_tile\_and\_blk\_(?rfdc-update-nco)\_(?rfdc-update-nco\_tile-idx\_blk-idx\_adc|dac\_nco-ghz\_[phase]\_[trigger])
+ #help rfdc-update-nco set\_fine\_mixer\_freq\_and\_phase\_for\_adc|dac\_converter\_tile\_and\_blk\_(?rfdc-update-nco)\_(?rfdc-update-nco\_tile-idx\_blk-idx\_adc|dac\_nco-ghz\_[phase]\_[trigger])
 #help rfdc-set-mixer-event-source set\_source\_for\_mixer\_update\_events\_for\_adc|dac\_converter\_tile\_and\_blk\_(?rfdc-set-mixer-event-source\_tile-idx\_blk-idx\_adc|dac
 #help rfdc-set-mixer-scale set\_mixer\_scale\_for\_adc|dac\_converter\_tile\_and\_blk\_(?rfdc-set-mixer-scale\_tile-idx\_blk-idx\_adc|dac\_mixer-scale\_[trigger]
 #help rfdc-set-coarse-mixer-freq set\_coarse\_mixer\_freq\_for\_adc|dac\_converter\_tile\_and\_blk\_(?rfdc-set-coarse-mixer-freq\_tile-idx\_blk-idx\_adc|dac\_coarse-freq\_[trigger]
