@@ -9,7 +9,7 @@
 
 1. Install librfdc.so.8.1
 
-  In the CASPER RFSoC4x2 Linux image, either replace `librfdc.so.1.1` at
+  In the ZCU216 FPGA linux system, either replace `librfdc.so.1.1` at
   `/opt/local/lib` with this library, or copy `librfdc.so.8.1` to `/opt/local/lib`
   and update the `librfdc.so.1` symbolic link to point to this new library.
 
@@ -26,10 +26,10 @@
 
 2. Install the new tcpborphserver, `tcpborphserver_v8.1`
 
-  Replace the existing one at `/home/casper/bin/` renaming `tcpborphserver_v8.1`
+  Replace the existing one at `/bin/` renaming `tcpborphserver_v8.1`
   to `tcpborphserver`  e.g.,
 
-  `mv tcpborphserver_v8.1 /home/casper/bin/tcpborphserver3`
+  `mv tcpborphserver_v8.1 /bin/tcpborphserver3`
 
   make sure that tbs has the proper permissions to execute
 
