@@ -1,4 +1,4 @@
-homin@homin-5820:~$ telnet 192.168.40.221  7147
+ homin@homin-5820:~$ telnet 192.168.40.221  7147
  Trying 192.168.40.221...
  Connected to 192.168.40.221.
  Escape character is '^]'.
@@ -6,10 +6,12 @@ homin@homin-5820:~$ telnet 192.168.40.221  7147
  #version-connect katcp-protocol 5.0-M
  #version-connect kernel 5.4.0-xilinx-v2020.2 #1\_SMP\_Thu\_Jul\_15\_16:49:16\_UTC\_2021
  ?help
- #help client-list displays\_client\_list\_(?client-list)
- #help listener-create accept\_new\_duplex\_connections\_on\_given\_interface\_(?listener-  create\_label\_[port\_[interface\_[group]]])
- #help system-info report\_server\_information\_(?system-info)
- #help version version\_operations\_(?sensor\_[add\_module\_version\_[mode]|remove\_module])
+  #help client-list displays\_client\_list\_(?client-list)
+
+  #help listener-create accept\_new\_duplex\_connections\_on\_given\_interface\_(?listener-  create\_label\_[port\_[interface\_[group]]])
+
+  #help system-info report\_server\_information\_(?system-info)
+  #help version version\_operations\_(?sensor\_[add\_module\_version\_[mode]|remove\_module])
  #help sensor sensor\_operations\_(?sensor\_[list|create|relay\_job-name])
  #help process register\_a\_process\_command\_(?process\_executable\_help-string\_[mode]
  #help job job\_operations\_(?job\_[list|process\_notice-name\_exec://executable-file|network\_notice- name\_katcp://net-host:remote-port|watchdog\_job-name|match\_job-name\_inform-message|stop\_job-name])
