@@ -2,8 +2,8 @@
 
  ...
 
- (casper_venv) homin@homin-5820:~/rfsoc/python3/casper_venv$ cd casperfpga
- (casper_venv) homin@homin-5820:~/rfsoc/python3/casper_venv/casperfpga$ git checkout -b rfsocs/rfdc  origin/rfsocs/rfdc
+  (casper_venv) homin@homin-5820:~/rfsoc/python3/casper_venv$ cd casperfpga
+  (casper_venv) homin@homin-5820:~/rfsoc/python3/casper_venv/casperfpga$ git checkout -b rfsocs/rfdc  origin/rfsocs/rfdc
  Branch 'rfsocs/rfdc' set up to track remote branch 'rfsocs/rfdc' from 'origin'.
  Switched to a new branch 'rfsocs/rfdc'
 
