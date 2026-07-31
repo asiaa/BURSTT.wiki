@@ -30,3 +30,5 @@
 
    6. Round Half Down (Nearest, Ties Toward Zero)
   How it works: If halfway, rounds toward zero ($+1.5 \rightarrow +1$, $-1.5 \rightarrow -1$).Key Feature: The exact inverse of Round Half Up. Shrinks magnitude at midpoints.
+
+   7. Refer to casper's library block, "convert".
